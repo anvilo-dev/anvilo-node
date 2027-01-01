@@ -56,4 +56,6 @@ cosign verify --key anvilo-release.pub ghcr.io/anvilo-dev/node:<version>
 
 Email [support@anvilo.io](mailto:support@anvilo.io). Report vulnerabilities through our [security policy](https://github.com/anvilo-dev/anvilo-node/blob/main/SECURITY.md), not a public issue.
 
-Third-party software in the image keeps its own license.
+## License
+
+The files in this repository are licensed under the [Apache License 2.0](https://github.com/anvilo-dev/anvilo-node/blob/main/LICENSE). That doesn't cover the published packages: Anvilo's software in them is covered by your agreement with Anvilo, and third-party software keeps its own license.
